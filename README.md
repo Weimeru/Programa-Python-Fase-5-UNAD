@@ -23,7 +23,7 @@ Salida:
 
 ```
 --- VIDEOTECA DIGITAL ---
-Criterios: calificación >= 8 y año >= 2015
+Criterios: calificación >= N y año >= NNNN
 Títulos que cumplen ambos criterios:
 - <Titulo de Pelicula> | Año: < -- > | Calificación: < -- > | Género: < -- >
 - <Titulo de Pelicula> | Año: < -- > | Calificación: < -- > | Género: < -- >
