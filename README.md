@@ -24,5 +24,9 @@ Salida:
 ```
 --- VIDEOTECA DIGITAL ---
 Criterios: calificación >= 8 y año >= 2015
-Total de títulos que cumplen ambos criterios: 3
+Títulos que cumplen ambos criterios:
+- <Titulo de Pelicula> | Año: < -- > | Calificación: < -- > | Género: < -- >
+- <Titulo de Pelicula> | Año: < -- > | Calificación: < -- > | Género: < -- >
+- <Titulo de Pelicula> | Año: < -- > | Calificación: < -- > | Género: < -- >
+Total de títulos que cumplen ambos criterios: N
 ```
